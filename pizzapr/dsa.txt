@@ -1,0 +1,34 @@
+# #syack LIFO or FIFO 
+# operations
+# 1)push-->insert
+# 2)pop-->delete
+# 3)peekv-->view top item
+
+# is empty gheck stack empty
+# SIZE--number of items
+
+#push add an item in top
+# 1)create empty stack
+# 2)input ValueError
+# 3)add value to stack
+# 4)print stack
+
+#psudo code
+push(data)
+if (stack id full)
+    print stack OverflowError
+else
+    top++
+    stack[value]=data
+
+#pop psudocode 
+pop()
+if (stack is empty)
+    stack underscore element
+else 
+    top--
+    stack of 
+
+peek()
+if stack is empty
+    return array of stacka ss
